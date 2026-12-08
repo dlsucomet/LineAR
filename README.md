@@ -12,8 +12,11 @@ sizeable amount of learners.
 * **Hardware Interface:** DirectShow (Windows camera pipeline), overhead webcam, and overhead projector
 
 ## Setup 
-After installing the dependencies, you must make sure to have a functional and preferably
-high quality computer web camera and a projector. Only then should you run `python client/launcher.py` 
-and proceed with the system.
+The experiment setup makes use of a computer web cam and a projector. The projector was placed overhead, 
+approximately 31 inches above the surface of the table. The camera is only 17 inches above the table and 
+approximately 9.5 inches towards to backside of the projector, as to not block it. A specialized paper 
+was also made that was equipped with AruCo markers and quick response (QR) codes to allow for paper
+tracking and extracting problems details. 
 
-Exact measurements for the setup is yet to be included. 
+After installing the dependencies and setting up the hardware, only then should you run `python client/launcher.py`.
+
